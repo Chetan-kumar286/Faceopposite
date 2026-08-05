@@ -1,1 +1,276 @@
 
+{% extends 'newapp/base.html' %}
+{% load static %}
+{% block title %}Home | FaceOpposite{% endblock %}
+
+{% block content %}
+<div class="container pb-5 mb-5">
+
+  <!-- Hero Section -->
+  <div class="panel mb-4">
+    <h1 class="display-6 fw-bold">
+      No algorithm. No games. only time.
+      <h2><span class="grad">Chronological Feed.</span></h2>
+    </h1>
+    <p class="subtle">Only one rule — <span class="grad fw-semibold">Latest on the Top<span>
+        No shuffling No hidden ranking.</p>
+  </div>
+
+  <!-- Search Results -->
+  {% if search_query %}
+    <div class="panel mb-4">
+      <h4 class="mb-3">Search Results for "{{ search_query }}"</h4>
+
+      {% for u in search_results %}
+        <div class="feed-card p-3 mb-3 d-flex justify-content-between align-items-center">
+          <div>
+            <h6 class="mb-1">@{{ u.username }}</h6>
+            <small class="text-secondary">FaceOpposite User</small>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="{% url 'toggle_follow' u.id %}"
+               class="btn btn-sm {% if u.id in following_ids %}btn-outline-light{% else %}btn-primary{% endif %}">
+              {% if u.id in following_ids %}Unfollow{% else %}Follow{% endif %}
+            </a>
+            <a href="{% url 'chat_room' u.username %}" class="btn btn-success btn-sm">Message</a>
+          </div>
+        </div>
+      {% empty %}
+        <p class="text-secondary">No users found.</p>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <!-- Filters -->
+  <div class="d-flex flex-wrap gap-2 mb-4">
+    <a href="{% url 'home' %}" class="btn {% if current_filter == 'all' %}btn-primary{% else %}btn-ghost{% endif %}">All Posts</a>
+    <a href="{% url 'home' %}?type=text" class="btn {% if current_filter == 'text' %}btn-primary{% else %}btn-ghost{% endif %}">Text</a>
+    <a href="{% url 'home' %}?type=photos" class="btn {% if current_filter == 'photos' %}btn-primary{% else %}btn-ghost{% endif %}">Photos</a>
+    <a href="{% url 'home' %}?type=videos" class="btn {% if current_filter == 'videos' %}btn-primary{% else %}btn-ghost{% endif %}">Videos</a>
+  </div>
+
+  <!-- Feed -->
+  {% for post in posts %}
+    <div class="feed-card mb-4">
+
+      <!-- Post Header -->
+      <div class="feed-header d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-2">
+          <div class="fo-avatar">{{ post.user.username|slice:":1"|upper }}</div>
+          <div>
+            <div class="feed-user">@{{ post.user.username }}</div>
+            <div class="feed-time">{{ post.created_at|timesince }} ago</div>
+          </div>
+        </div>
+
+        <!-- 3-dot menu -->
+        <div class="dropdown">
+          <button class="btn btn-link text-secondary p-0 border-0" type="button" data-bs-toggle="dropdown">⋮</button>
+          <ul class="dropdown-menu dropdown-menu-end bg-dark border-secondary">
+            {% if post.user == request.user %}
+              <li>
+                <form action="{% url 'edit_post' post.id %}" method="POST" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-warning px-3 py-2 bg-transparent border-0 w-100 text-start">✏️ Edit Post</button>
+                </form>
+              </li>
+              <li>
+                <form action="{% url 'delete_post' post.id %}" method="POST"
+                      onsubmit="return confirm('Kya aap sach me ye post delete karna chahte hain?');" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-danger px-3 py-2 bg-transparent border-0 w-100 text-start">🗑️ Delete Post</button>
+                </form>
+              </li>
+            {% else %}
+              <li>
+                <form action="{% url 'hide_post' post.id %}" method="POST" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-warning px-3 py-2 bg-transparent border-0 w-100 text-start">Hide Post</button>
+                </form>
+              </li>
+              <li>
+                <form action="{% url 'report_post' post.id %}" method="POST" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-warning px-3 py-2 bg-transparent border-0 w-100 text-start">Report Post</button>
+                </form>
+              </li>
+            {% endif %}
+          </ul>
+        </div>
+      </div>
+
+      <!-- Post Content -->
+      {% if post.content %}
+        <div class="feed-body">
+          <p class="mb-0">{{ post.content }}</p>
+        </div>
+      {% endif %}
+
+      {% if post.image %}
+        <div class="feed-media"><img src="{{ post.image.url }}" alt="post image"></div>
+      {% endif %}
+
+      {% if post.video %}
+        <div class="feed-media">
+          <video controls><source src="{{ post.video.url }}"></video>
+        </div>
+      {% endif %}
+
+      <!-- Actions -->
+      <div class="d-flex gap-3 px-3 p-4">
+        <button class="fo-action-btn like-btn" data-post-id="{{ post.id }}">
+          {% if request.user in post.likes.all %}❤️{% else %}🤍{% endif %}
+          <span id="like-count-{{ post.id }}">{{ post.likes.count }}</span> Like
+        </button>
+
+        <button class="fo-action-btn" onclick="showCommentBox('{{ post.id }}')">
+          💬 {{ post.comments.count }} Comment
+        </button>
+
+        <button class="fo-action-btn" onclick="alert('Share karne ki suvidha jald aayegi!')">↗ Share</button>
+        <button class="fo-action-btn" onclick="alert('Save karne ki suvidha jald aayegi!')">💾 Save</button>
+      </div>
+
+      <!-- Comments (hidden by default) -->
+      <div id="comment-box-{{ post.id }}" class="feed-comments px-3 pb-3" style="display:none;">
+        <form method="POST" action="{% url 'add_comment' post.id %}" class="d-flex gap-2 mb-2">
+          {% csrf_token %}
+          <input type="text" name="text" class="form-control form-control-sm" placeholder="Comment likho..." required>
+          <button type="submit" class="btn btn-sm btn-primary">Post</button>
+        </form>
+
+        {% for comment in post.comments.all %}
+          <div class="d-flex justify-content-between align-items-start mb-2">
+            <small><strong>@{{ comment.user.username }}</strong>: {{ comment.text }}</small>
+            {% if comment.user == request.user %}
+              <form method="POST" action="{% url 'delete_comment' post.id comment.id %}" style="display:inline;">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-sm btn-link text-danger p-0">Delete</button>
+              </form>
+            {% endif %}
+          </div>
+        {% empty %}
+          <p class="text-secondary small mb-0">No Comments Yet. Make Your 1st comment</p>
+        {% endfor %}
+      </div>
+
+    </div>
+
+  {% empty %}
+    <!-- Empty State -->
+    <div class="fo-empty-state panel text-center">
+      <h5 class="mt-3 mb-1">Abhi koi post nahi hai</h5>
+      <p class="text-secondary mb-3">Pehla post karo — feed shuru karo!</p>
+      {% if user.is_authenticated %}
+        <a href="{% url 'community' %}" class="btn btn-primary">✍️ Post Likho</a>
+      {% else %}
+        <a href="{% url 'login' %}" class="btn btn-primary">Login karke post karo</a>
+      {% endif %}
+    </div>
+  {% endfor %}
+
+</div>
+
+<!-- Floating Action Button -->
+{% if user.is_authenticated %}
+  <a href="{% url 'community' %}" class="fo-fab" title="Create Post">✏️</a>
+{% endif %}
+
+<!-- Bottom Navigation -->
+<nav class="fo-bottom-nav">
+  <a href="{% url 'home' %}" class="fo-nav-item {% if request.resolver_match.url_name == 'home' %}fo-nav-active{% endif %}">
+    <span class="fo-nav-icon">🏠</span><span class="fo-nav-label">Home</span>
+  </a>
+  <a href="{% url 'home' %}?q=" class="fo-nav-item">
+    <span class="fo-nav-icon">🔍</span><span class="fo-nav-label">Search</span>
+  </a>
+  {% if user.is_authenticated %}
+    <a href="{% url 'chat_room' request.user.username %}" class="fo-nav-item">
+      <span class="fo-nav-icon">💬</span><span class="fo-nav-label">Messages</span>
+    </a>
+  {% else %}
+    <a href="{% url 'login' %}" class="fo-nav-item">
+      <span class="fo-nav-icon">💬</span><span class="fo-nav-label">Messages</span>
+    </a>
+  {% endif %}
+  <a href="#" class="fo-nav-item">
+    <span class="fo-nav-icon">🔔</span><span class="fo-nav-label">Alerts</span>
+  </a>
+  {% if user.is_authenticated %}
+    <a href="{% url 'profile' user.username %}" class="fo-nav-item">
+      <span class="fo-nav-icon">👤</span><span class="fo-nav-label">Profile</span>
+    </a>
+  {% else %}
+    <a href="{% url 'login' %}" class="fo-nav-item">
+      <span class="fo-nav-icon">🔑</span><span class="fo-nav-label">Login</span>
+    </a>
+  {% endif %}
+</nav>
+
+<style>
+  .fo-avatar {
+    width: 38px; height: 38px; border-radius: 50%;
+    background: linear-gradient(135deg, #7c6ef7, #5a4fcf);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 15px; color: #fff; flex-shrink: 0;
+  }
+  .fo-action-btn {
+    background: transparent; border: none; color: #9a9abf;
+    font-size: 13px; padding: 6px 10px; border-radius: 8px;
+    cursor: pointer; display: flex; align-items: center; gap: 4px;
+    transition: background 0.15s, color 0.15s;
+  }
+  .fo-action-btn:hover { background: rgba(124, 110, 247, 0.12); color: #c4b5fd; }
+  .feed-comments { border-top: 1px solid rgba(124, 110, 247, 0.12); padding-top: 10px; }
+  .fo-empty-state { padding: 3rem 1.5rem; }
+  .fo-fab {
+    position: fixed; bottom: 80px; right: 20px; width: 52px; height: 52px;
+    background: #7c6ef7; border-radius: 50%; display: flex;
+    align-items: center; justify-content: center; font-size: 20px;
+    text-decoration: none; box-shadow: 0 4px 20px rgba(124, 110, 247, 0.45); z-index: 999;
+  }
+  .fo-bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; height: 62px;
+    background: #0f1117; border-top: 1px solid rgba(124, 110, 247, 0.18);
+    display: flex; align-items: center; justify-content: space-around; z-index: 1000; padding: 0 8px;
+  }
+  .fo-nav-item {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    text-decoration: none; padding: 6px 16px; border-radius: 12px; flex: 1;
+  }
+  .fo-nav-item:hover { background: rgba(124, 110, 247, 0.1); }
+  .fo-nav-icon { font-size: 20px; line-height: 1; }
+  .fo-nav-label { font-size: 11px; color: #6b6b8e; font-weight: 500; }
+  .fo-nav-active .fo-nav-icon { filter: drop-shadow(0 0 4px #7c6ef7); }
+  .fo-nav-active .fo-nav-label { color: #7c6ef7; }
+  .dropdown-menu-item:hover { background: rgba(255, 255, 255, 0.08) !important; }
+</style>
+
+<script>
+  // Comment box show/hide
+  function showCommentBox(postId) {
+    var box = document.getElementById("comment-box-" + postId);
+    box.style.display = (box.style.display === "none" || box.style.display === "") ? "block" : "none";
+  }
+
+  // Like button (AJAX, no page reload)
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(".like-btn");
+    if (!btn) return;
+
+    var postId = btn.getAttribute("data-post-id");
+    var csrfInput = document.querySelector("[name=csrfmiddlewaretoken]");
+    var csrf = csrfInput ? csrfInput.value : "";
+
+    fetch("/like/" + postId + "/", {
+      method: "POST",
+      headers: { "X-CSRFToken": csrf, "X-Requested-With": "fetch" }
+    })
+      .then(res => res.json())
+      .then(data => {
+        var icon = data.liked ? "❤️" : "🤍";
+        btn.innerHTML = icon + ' <span id="like-count-' + postId + '">' + data.count + '</span> Like';
+      });
+  });
+</script>
+{% endblock %}
