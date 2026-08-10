@@ -1,1040 +1,275 @@
-{% extends 'base.html' %}
-
+{% extends 'newapp/base.html' %}
 {% load static %}
+{% block title %}Home | FaceOpposite{% endblock %}
 
-{% block start %}
-<section class="main-slider">
-<div class="rev_slider_wrapper fullwidthbanner-container" id="rev_slider_one_wrapper" data-source="gallery">
-<div class="rev_slider fullwidthabanner" id="rev_slider_one" data-version="5.4.1">
-<ul>
+{% block content %}
+<div class="container pb-5 mb-5">
 
-<li data-index="rs-1" data-transition="zoomout">
+  <!-- Hero Section -->
+  <div class="panel mb-4">
+    <h1 class="display-6 fw-bold">
+      No algorithm. No games. only time.
+      <h2><span class="grad">Chronological Feed.</span></h2>
+    </h1>
+    <p class="subtle">Only one rule — <span class="grad fw-semibold">Latest on the Top<span>
+        No shuffling No hidden ranking.</p>
+  </div>
 
-<img src="{% static 'images/main-slider/1.jpg' %}" alt class="rev-slidebg">
-<div class="tp-caption" data-paddingbottom="[15,15,15,15]" data-paddingleft="[15,15,15,15]" data-paddingright="[0,0,0,0]" data-paddingtop="[10,10,10,10]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['750','750','750','750']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['-200','-190','-170','-200']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<span class="sub-title"><i class="icon flaticon-bulb"></i> <span>Flare SolarTech</span></span>
-</div>
-<div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[15,15,15,15]" data-paddingright="[15,15,15,15]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['950','750','750','480']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['-45','-50','-50','-100']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<h1>Best Solar <br>Plant System</h1>
-</div>
-<div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[15,15,15,15]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['750','750','750','450']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['110','90','90','10']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<div class="text">We provide the best solar plant and infrastructure to the employees for producing the best product.
-</div>
-</div>
-<div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[15,15,15,15]" data-paddingright="[15,15,15,15]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['700','750','700','450']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['210','185','200','120']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<a href="{% url 'page-service-details' %}" class="theme-btn btn-style-one"><span class="btn-title">Our Services<i class="icon icon-sm-arrow"></i></span></a>
-</div>
-</li>
+  <!-- Search Results -->
+  {% if search_query %}
+    <div class="panel mb-4">
+      <h4 class="mb-3">Search Results for "{{ search_query }}"</h4>
 
-<li data-index="rs-2" data-transition="zoomout">
+      {% for u in search_results %}
+        <div class="feed-card p-3 mb-3 d-flex justify-content-between align-items-center">
+          <div>
+            <h6 class="mb-1">@{{ u.username }}</h6>
+            <small class="text-secondary">FaceOpposite User</small>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="{% url 'toggle_follow' u.id %}"
+               class="btn btn-sm {% if u.id in following_ids %}btn-outline-light{% else %}btn-primary{% endif %}">
+              {% if u.id in following_ids %}Unfollow{% else %}Follow{% endif %}
+            </a>
+            <a href="{% url 'chat_room' u.username %}" class="btn btn-success btn-sm">Message</a>
+          </div>
+        </div>
+      {% empty %}
+        <p class="text-secondary">No users found.</p>
+      {% endfor %}
+    </div>
+  {% endif %}
 
-<img src="{% static 'images/main-slider/solar-back.jpg' %}" alt class="rev-slidebg">
-<div class="tp-caption" data-paddingbottom="[15,15,15,15]" data-paddingleft="[15,15,15,15]" data-paddingright="[0,0,0,0]" data-paddingtop="[10,10,10,10]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['750','750','750','750']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['-200','-190','-170','-200']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<span class="sub-title"><i class="icon flaticon-bulb"></i> <span>Flare SolarTech</span></span>
-</div>
-<div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[15,15,15,15]" data-paddingright="[15,15,15,15]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['950','750','750','480']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['-45','-50','-50','-100']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<h1>Clean and Renewable  <br></h1>
-</div>
-<div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[15,15,15,15]" data-paddingright="[0,0,0,0]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['750','750','750','450']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['110','90','90','10']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<div class="text">We're passionate about transforming the way we power our homes and businesses.
-</div>
-</div>
-<div class="tp-caption" data-paddingbottom="[0,0,0,0]" data-paddingleft="[15,15,15,15]" data-paddingright="[15,15,15,15]" data-paddingtop="[0,0,0,0]" data-responsive_offset="on" data-type="text" data-height="none" data-width="['700','750','700','450']" data-whitespace="normal" data-hoffset="['0','0','0','0']" data-voffset="['210','185','200','120']" data-x="['left','left','left','left']" data-y="['middle','middle','middle','middle']" data-textalign="['top','top','top','top']" data-frames="[{&quot;delay&quot;:1000,&quot;speed&quot;:1500,&quot;frame&quot;:&quot;0&quot;,&quot;from&quot;:&quot;y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;&quot;,&quot;mask&quot;:&quot;x:0px;y:0px;s:inherit;e:inherit;&quot;,&quot;to&quot;:&quot;o:1;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;},{&quot;delay&quot;:&quot;wait&quot;,&quot;speed&quot;:300,&quot;frame&quot;:&quot;999&quot;,&quot;to&quot;:&quot;auto:auto;&quot;,&quot;ease&quot;:&quot;Power3.easeInOut&quot;}]">
-<a href="{% url 'page-service-details' %}" class="theme-btn btn-style-one"><span class="btn-title">Our Services<i class="icon icon-sm-arrow"></i></span></a>
-</div>
-</li>
-</ul>
-</div>
-</div>
-</section>
+  <!-- Filters -->
+  <div class="d-flex flex-wrap gap-2 mb-4">
+    <a href="{% url 'home' %}" class="btn {% if current_filter == 'all' %}btn-primary{% else %}btn-ghost{% endif %}">All Posts</a>
+    <a href="{% url 'home' %}?type=text" class="btn {% if current_filter == 'text' %}btn-primary{% else %}btn-ghost{% endif %}">Text</a>
+    <a href="{% url 'home' %}?type=photos" class="btn {% if current_filter == 'photos' %}btn-primary{% else %}btn-ghost{% endif %}">Photos</a>
+    <a href="{% url 'home' %}?type=videos" class="btn {% if current_filter == 'videos' %}btn-primary{% else %}btn-ghost{% endif %}">Videos</a>
+  </div>
 
+  <!-- Feed -->
+  {% for post in posts %}
+    <div class="feed-card mb-4">
 
-<section class="features-section pull-up pt-0">
-<div class="auto-container">
-<div class="row g-0">
+      <!-- Post Header -->
+      <div class="feed-header d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-2">
+          <div class="fo-avatar">{{ post.user.username|slice:":1"|upper }}</div>
+          <div>
+            <div class="feed-user">@{{ post.user.username }}</div>
+            <div class="feed-time">{{ post.created_at|timesince }} ago</div>
+          </div>
+        </div>
 
-<div class="video-column col-lg-4 col-md-12">
+        <!-- 3-dot menu -->
+        <div class="dropdown">
+          <button class="btn btn-link text-secondary p-0 border-0" type="button" data-bs-toggle="dropdown">⋮</button>
+          <ul class="dropdown-menu dropdown-menu-end bg-dark border-secondary">
+            {% if post.user == request.user %}
+              <li>
+                <form action="{% url 'edit_post' post.id %}" method="POST" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-warning px-3 py-2 bg-transparent border-0 w-100 text-start">✏️ Edit Post</button>
+                </form>
+              </li>
+              <li>
+                <form action="{% url 'delete_post' post.id %}" method="POST"
+                      onsubmit="return confirm('Kya aap sach me ye post delete karna chahte hain?');" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-danger px-3 py-2 bg-transparent border-0 w-100 text-start">🗑️ Delete Post</button>
+                </form>
+              </li>
+            {% else %}
+              <li>
+                <form action="{% url 'hide_post' post.id %}" method="POST" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-warning px-3 py-2 bg-transparent border-0 w-100 text-start">Hide Post</button>
+                </form>
+              </li>
+              <li>
+                <form action="{% url 'report_post' post.id %}" method="POST" class="m-0">
+                  {% csrf_token %}
+                  <button type="submit" class="dropdown-menu-item text-warning px-3 py-2 bg-transparent border-0 w-100 text-start">Report Post</button>
+                </form>
+              </li>
+            {% endif %}
+          </ul>
+        </div>
+      </div>
 
-<div class="video-box wow fadeInUp">
-<figure class="image"><img src="{% static 'images/resource/feature1-1.jpg' %}" alt></figure>
-<a href="#" class="play-btn lightbox-image" data-caption><i class="icon fa fa-play" aria-hidden="true"></i></a>
-</div>
-</div>
+      <!-- Post Content -->
+      {% if post.content %}
+        <div class="feed-body">
+          <p class="mb-0">{{ post.content }}</p>
+        </div>
+      {% endif %}
 
-<div class="services-column col-lg-8 col-md-12">
-<div class="inner-column">
-<div class="info-box wow fadeInUp" data-wow-delay="300ms">
-<i class="icon flaticon-backup"></i>
-<div class="text">Solar panels generally require minimal maintenance. </div>
-</div>
-<div class="row g-0">
+      {% if post.image %}
+        <div class="feed-media"><img src="{{ post.image.url }}" alt="post image"></div>
+      {% endif %}
 
-<div class="feature-block col-lg-6 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/feature1-2.jpg' %}" alt></a></figure>
-<div class="content-box">
-<h4 class="title"><a href="{% url 'page-service-details' %}">Residential <br> Solutions</a></h4>
-<a href="{% url 'page-service-details' %}" class="theme-btn read-more"><i class="fa fa-plus"></i></a>
-</div>
-</div>
-</div>
-</div>
+      {% if post.video %}
+        <div class="feed-media">
+          <video controls><source src="{{ post.video.url }}"></video>
+        </div>
+      {% endif %}
 
-<div class="feature-block col-lg-6 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/feature1-3.jpg' %}" alt></a></figure>
-<div class="content-box">
-<h4 class="title"><a href="{% url 'page-service-details' %}">Commercial <br>Solutions</a></h4>
-<a href="{% url 'page-service-details' %}" class="theme-btn read-more"><i class="fa fa-plus"></i></a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
+      <!-- Actions -->
+      <div class="d-flex gap-3 px-3 p-4">
+        <button class="fo-action-btn like-btn" data-post-id="{{ post.id }}">
+          {% if request.user in post.likes.all %}❤️{% else %}🤍{% endif %}
+          <span id="like-count-{{ post.id }}">{{ post.likes.count }}</span> Like
+        </button>
 
+        <button class="fo-action-btn" onclick="showCommentBox('{{ post.id }}')">
+          💬 {{ post.comments.count }} Comment
+        </button>
 
-<section class="about-section pt-0">
-<!-- <div class="float-text">Flare SolarTech</div> -->
-<div class="auto-container">
-<div class="outer-box">
-<div class="row">
-<div class="content-column col-xl-5 col-lg-6 col-md-12 col-sm-12 order-lg-2 wow fadeInRight" data-wow-delay="300ms">
-<div class="inner-column">
-<div class="sec-title">
-<div class="sub-title-outer">
-<span class="sub-title">ABOUT FLARE SOLARTECH</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">Industry leading solar system provider</h2>
-<div class="text">At Flare SolarTech Pvt. Ltd.  we're on a mission to make solar energy accessible and affordable for everyone. As advocates for clean energy and environmental sustainability, we're passionate about transforming the way we power our homes and businesses.
-</div>
-<div class="text">Driven by our commitment to sustainability and innovation, we leverage the latest advancements in solar technology to deliver reliable, cost-effective, and environmentally friendly energy solutions. 
-</div>
-</div>
-<a href="{% url 'about' %}" class="theme-btn btn-style-one"><span class="btn-title">Read More<i class="icon icon-sm-arrow"></i></span></a>
-<!-- <div class="bottom-box">
-<ul class="list-style-three">
-<li><i class="icon flaticon-solar-panels"></i> Significantly reduces <br> electricity bills</li>
-<li><i class="icon flaticon-solar-panel-6"></i> A solar installation <br> makes attractive</li>
-<li><i class="icon flaticon-solar-energy-1"></i> Help lower electricity <br> residential costs</li>
-</ul>
-</div> -->
-<!-- <div class="author-box">
-<div class="inner">
-<div class="author-image"><img src="{% static 'images/resource/about1-thumb1.jpg' %}" alt="Image"></div>
-<h6 class="name">Rahul  </h6>
-<div class="designation">CEO, Flare SolarTech</div>
-<img src="{% static 'images/resource/sign.png' %}" alt="Signature">
-</div>
-</div> -->
+        <button class="fo-action-btn" onclick="alert('Share karne ki suvidha jald aayegi!')">↗ Share</button>
+        <button class="fo-action-btn" onclick="alert('Save karne ki suvidha jald aayegi!')">💾 Save</button>
+      </div>
 
+      <!-- Comments (hidden by default) -->
+      <div id="comment-box-{{ post.id }}" class="feed-comments px-3 pb-3" style="display:none;">
+        <form method="POST" action="{% url 'add_comment' post.id %}" class="d-flex gap-2 mb-2">
+          {% csrf_token %}
+          <input type="text" name="text" class="form-control form-control-sm" placeholder="Comment likho..." required>
+          <button type="submit" class="btn btn-sm btn-primary">Post</button>
+        </form>
 
-</div>
-</div>
+        {% for comment in post.comments.all %}
+          <div class="d-flex justify-content-between align-items-start mb-2">
+            <small><strong>@{{ comment.user.username }}</strong>: {{ comment.text }}</small>
+            {% if comment.user == request.user %}
+              <form method="POST" action="{% url 'delete_comment' post.id comment.id %}" style="display:inline;">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-sm btn-link text-danger p-0">Delete</button>
+              </form>
+            {% endif %}
+          </div>
+        {% empty %}
+          <p class="text-secondary small mb-0">No Comments Yet. Make Your 1st comment</p>
+        {% endfor %}
+      </div>
 
-<div class="image-column col-xl-7 col-lg-6 col-md-12 col-sm-12">
-<div class="inner-column">
-<div class="bg-home"></div>
-<div class="image-box">
-<div class="image reveal"><img src="{% static 'images/resource/about1-1.png' %}" alt="Image"></div>
-<div class="image-2 zoom-one" data-wow-delay="300ms"><img src="{% static 'images/resource/about1-2.jpg' %}" alt="Image"></div>
-<div class="exp-box">
-<i class="icon flaticon-bulb"></i><br>
-<span class="text">Affordable System</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
+    </div>
 
+  {% empty %}
+    <!-- Empty State -->
+    <div class="fo-empty-state panel text-center">
+      <h5 class="mt-3 mb-1">Abhi koi post nahi hai</h5>
+      <p class="text-secondary mb-3">Pehla post karo — feed shuru karo!</p>
+      {% if user.is_authenticated %}
+        <a href="{% url 'community' %}" class="btn btn-primary">✍️ Post Likho</a>
+      {% else %}
+        <a href="{% url 'login' %}" class="btn btn-primary">Login karke post karo</a>
+      {% endif %}
+    </div>
+  {% endfor %}
 
-<div class="marquee-section">
-<div class="marquee">
-<div class="marquee-group">
-<div class="text">Electricity</div>
-<div class="text">Panels</div>
-<div class="text">Solar</div>
-<div class="text">Energy</div>
-<div class="text">Power</div>
-<div class="text">Panels</div>
-</div>
-<div aria-hidden="true" class="marquee-group">
-<div class="text">Electricity</div>
-<div class="text">Panels</div>
-<div class="text">Solar</div>
-<div class="text">Energy</div>
-<div class="text">Power</div>
-<div class="text">Panels</div>
-</div>
-</div>
 </div>
 
+<!-- Floating Action Button -->
+{% if user.is_authenticated %}
+  <a href="{% url 'community' %}" class="fo-fab" title="Create Post">✏️</a>
+{% endif %}
 
-<section class="fun-fact-section pb-0">
-<div class="icon-turbines-3"></div>
-<div class="auto-container">
-<div class="fact-counter">
-<div class="icon-turbines-2"></div>
-<div class="row">
-
-<div class="content-column col-xl-4 col-lg-4 col-md-12 col-sm-12 wow fadeInLeft">
-<div class="inner-column">
-<h3 class="title">Renewable energy that benefits everyone</h3>
-<a href="{% url 'page-service-details' %}" class="read-more"> Our services <i class="fa fa-arrow-right"></i></a>
-</div>
-</div>
-
-<div class="image-column col-xl-3 col-lg-4 col-md-12 col-sm-12">
-<div class="inner-column">
-<figure class="image wow zoomIn"><img src="{% static 'images/resource/funfact1-1.png' %}" alt="Image"></figure>
-</div>
-</div>
-
-<div class="funfact-column col-xl-5 col-lg-4 col-md-12 col-sm-12">
-<div class="inner-column">
-
-<div class="counter-block wow fadeInUp">
-<div class="inner-box">
-<div class="icon-box"><i class="icon flaticon-solar-panels"></i></div>
-<div class="content-box">
-<div class="count-box"><span class="count-text" data-speed="3000" data-stop="210">0</span></div>
-<div class="counter-title">Systems Installed</div>
-</div>
-</div>
-</div>
-
-<div class="counter-block wow fadeInUp" data-wow-delay="300ms">
-<div class="inner-box">
-<div class="icon-box"><i class="icon flaticon-solar-panel-6"></i></div>
-<div class="content-box">
-<div class="count-box">₹<span class="count-text" data-speed="3000" data-stop="15">0</span>L</div>
-<h6 class="counter-title">Lifetime Savings</h6>
-</div>
-</div>
-</div>
-
-<div class="counter-block wow fadeInUp" data-wow-delay="600ms">
-<div class="inner-box">
-<div class="icon-box"><i class="icon flaticon-solar-energy-1"></i></div>
-<div class="content-box">
-<div class="count-box"><span class="count-text" data-speed="3000" data-stop="2315">0</span></div>
-<div class="counter-title">Participants Trained</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-
-<section class="services-section pull-up">
-<div class="bg bg-pattern-3"></div>
-<div class="auto-container">
-<div class="sec-title light text-center">
-<div class="sub-title-outer">
-<span class="sub-title">OUR SERVICES & PRODUCTS</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">We Provide Reliable Products That Meets <br> Your Requirements</h2>
-</div>
-<div class="services-carousel owl-carousel owl-theme default-dots">
-
-
-{% for service in services %}
-<div class="service-block">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image">
-  <a href="{% url 'page-service-details' %}">
-    {% if service.image %}
-      <img src="{{ service.image.url }}" alt="{{ service.title }}">
-    {% else %}
-      <img src="{% static 'images/resource/service1-1.jpg' %}" alt="Fallback Image" height="248">
-    {% endif %}
+<!-- Bottom Navigation -->
+<nav class="fo-bottom-nav">
+  <a href="{% url 'home' %}" class="fo-nav-item {% if request.resolver_match.url_name == 'home' %}fo-nav-active{% endif %}">
+    <span class="fo-nav-icon">🏠</span><span class="fo-nav-label">Home</span>
   </a>
-</figure>
-</div>
-<div class="content-box">
-<div class="icon-border-2"></div>
-<div class="icon-border-3"></div>
-<i class="icon flaticon-solar-panels"></i>
-<div class="content">
-<h4 class="title"><a href="{% url 'page-service-details' %}">{{ service.title }}</a></h4>
-<div class="text">{{ service.description | truncatechars:90 }}</div>
-</div>
-<div class="count">{{ forloop.counter | stringformat:"02d" }}</div>
-</div>
-</div>
-</div>
-{% endfor %}
-
-<div class="service-block">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/service1-2.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<div class="icon-border-2"></div>
-<div class="icon-border-3"></div>
-<i class="icon flaticon-solar-panel-6"></i>
-
-<div class="content">
-<h4 class="title"><a href="{% url 'page-service-details' %}">Solar Panel <br> Installation</a></h4>
-<div class="text">Solar power systems have a minimal environmental impact compared to other energy sources.</div>
-</div>
-<div class="count">01</div>
-</div>
-</div>
-</div>
-
-<div class="service-block">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/service1-3.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<div class="icon-border-2"></div>
-<div class="icon-border-3"></div>
-<i class="icon flaticon-solar-energy-1"></i>
-<div class="content">
-<h4 class="title"><a href="{% url 'page-service-details' %}">Energy Storage Solutions</a></h4>
-<div class="text">With over four decades of experience providing solutions to large-scale enterprises.</div>
-</div>
-<div class="count">01</div>
-</div>
-</div>
-</div>
-
-<div class="service-block">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/service1-1.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<div class="icon-border-2"></div>
-<div class="icon-border-3"></div>
-<i class="icon flaticon-solar-panels"></i>
-<div class="content">
-<h4 class="title"><a href="{% url 'page-service-details' %}">EPC <br> Services</a></h4>
-<div class="text">The extraction and combustion of fossil fuels result in environmental degradation.</div>
-</div>
-<div class="count">01</div>
-</div>
-</div>
-</div>
-
-<div class="service-block">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/service1-2.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<div class="icon-border-2"></div>
-<div class="icon-border-3"></div>
-<i class="icon flaticon-solar-panel-6"></i>
-<div class="content">
-<h4 class="title"><a href="{% url 'page-service-details' %}">Maintenance And Support</a></h4>
-<div class="text">Solar power systems have a minimal environmental impact compared to other energy sources.</div>
-</div>
-<div class="count">01</div>
-</div>
-</div>
-</div>
-
-<!-- <div class="service-block">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/service1-3.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<div class="icon-border-2"></div>
-<div class="icon-border-3"></div>
-<i class="icon flaticon-solar-energy-1"></i>
-<div class="content">
-<h4 class="title"><a href="{% url 'page-service-details' %}">Residential Solutions</a></h4>
-<div class="text">With over four decades of experience providing solutions to large-scale enterprises.</div>
-</div>
-<div class="count">01</div>
-</div>
-</div>
-</div> -->
-
-<!-- <div class="service-block">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-service-details' %}"><img src="{% static 'images/resource/service1-1.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<div class="icon-border-2"></div>
-<div class="icon-border-3"></div>
-<i class="icon flaticon-solar-panels"></i>
-<div class="content">
-<h4 class="title"><a href="{% url 'page-service-details' %}">Uitility Solutions</a></h4>
-<div class="text">The extraction and combustion of fossil fuels result in environmental degradation.</div>
-</div>
-<div class="count">01</div>
-</div>
-</div>
-</div> -->
-
-</div>
-
-</div>
-</section>
-
-
-<!-- <section class="about-section-two">
-<div class="icon-turbines-4"></div>
-<div class="auto-container">
-<div class="outer-box">
-<div class="row">
-
-<div class="content-column col-lg-6 col-md-12 col-sm-12 wow fadeInLeft">
-<div class="inner-column">
-<div class="sec-title">
-<div class="sub-title-outer">
-<span class="sub-title">Save Money</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">Savings for you, clean <br> power for your life</h2>
-<div class="text">The amount of money saved varies based on factors like energy consumption, local electricity rates, and the size of the solar installation. On average, homeowners can save thousands of dollars over the lifespan of their solar panels.</div>
-</div>
-<ul class="list-style-four two-column">
-<li><i class="fa fa-check-circle"></i>Full automation</li>
-<li><i class="fa fa-check-circle"></i>Super Factory</li>
-</ul>
-
-<div class="skills">
-
-<div class="skill-item">
-<div class="skill-header">
-<div class="skill-title">Installation</div>
-</div>
-<div class="skill-bar">
-<div class="bar-inner">
-<div class="bar progress-line" data-width="80">
-<div class="skill-percentage">
-<div class="count-box"><span class="count-text" data-speed="3000" data-stop="80">0</span>%</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<div class="skill-item">
-<div class="skill-header">
-<div class="skill-title">Service</div>
-</div>
-<div class="skill-bar">
-<div class="bar-inner">
-<div class="bar progress-line" data-width="90">
-<div class="skill-percentage">
-<div class="count-box"><span class="count-text" data-speed="3000" data-stop="90">0</span>%</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<a href="tel:+9298006869" class="info-btn-three">
-<i class="icon flaticon-customer-service"></i>
-<small>Call us for any inquiry</small>
-<strong>(010) 612 45 741</strong>
-</a>
-</div>
-</div>
-
-<div class="image-column col-xl-6 col-lg-6">
-<div class="inner-column wow fadeInLeft">
-<figure class="image overlay-anim reveal"><img src="{% static 'images/resource/about2-1.jpg' %}" alt="Image"></figure>
-<figure class="image-2 overlay-anim reveal"><img src="{% static 'images/resource/about2-2.jpg' %}" alt="Image"></figure>
-<div class="exp-box bounce-y">
-<div class="inner">
-<i class="icon flaticon-travel"></i>
-<h2 class="title">90%</h2>
-<span class="designation">Success Rate</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section> -->
-
-
-<section class="project-section-four">
-<div class="icon-dots-3"></div>
-<div class="auto-container">
-<div class="sec-title text-center">
-<div class="sub-title-outer">
-<span class="sub-title">Successful Installations</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">A track record that speaks <br>for itself</h2>
-</div>
-<div class="outer-box">
-
-<div class="project-block-four">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-projects' %}"><img src="{% static 'images/resource/project1-1.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<span class="float-text">Solar</span>
-<span class="cat">Flare SolarTech</span>
-<h4 class="title"><a href="{% url 'page-projects' %}">Customized Solar Power Systems</a></h4>
-<a href="#" class="theme-btn read-more"><i class="fa fa-plus"></i></a>
-</div>
-<div class="content-box-hover">
-<h4 class="title"><a href="{% url 'page-projects' %}">Customized Solar Power Systems</a></h4>
-</div>
-<div class="overlay-1"></div>
-</div>
-</div>
-
-<div class="project-block-four">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-projects' %}"><img src="{% static 'images/resource/project1-2.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<span class="float-text">Solar</span>
-<span class="cat">Flare SolarTech</span>
-<h4 class="title"><a href="{% url 'page-projects' %}">Energy Storage Solutions</a></h4>
-<a href="{% url 'page-projects' %}" class="theme-btn read-more"><i class="fa fa-plus"></i></a>
-</div>
-<div class="content-box-hover">
-<h4 class="title"><a href="{% url 'page-projects' %}">Energy Storage Solutions</a></h4>
-</div>
-<div class="overlay-1"></div>
-</div>
-</div>
-
-<div class="project-block-four active">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-projects' %}"><img src="{% static 'images/resource/project1-3.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<span class="float-text">Solar</span>
-<span class="cat">Flare SolarTech</span>
-<h4 class="title"><a href="{% url 'page-projects' %}">Solar Panel</a></h4>
-<a href="{% url 'page-projects' %}" class="theme-btn read-more"><i class="fa fa-plus"></i></a>
-</div>
-<div class="content-box-hover">
-<h4 class="title"><a href="{% url 'page-projects' %}">Installation</a></h4>
-</div>
-<div class="overlay-1"></div>
-</div>
-</div>
-
-<div class="project-block-four">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-projects' %}"><img src="{% static 'images/resource/project1-4.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<span class="float-text">Solar</span>
-<span class="cat">Flare SolarTech</span>
-<h4 class="title"><a href="{% url 'page-projects' %}">EPC Services</a></h4>
-<a href="{% url 'page-projects' %}" class="theme-btn read-more"><i class="fa fa-plus"></i></a>
-</div>
-<div class="content-box-hover">
-<h4 class="title"><a href="{% url 'page-projects' %}">EPC Services</a></h4>
-</div>
-<div class="overlay-1"></div>
-</div>
-</div>
-
-<div class="project-block-four">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image"><a href="{% url 'page-projects' %}"><img src="{% static 'images/resource/project1-5.jpg' %}" alt="Image"></a></figure>
-</div>
-<div class="content-box">
-<span class="float-text">Solar</span>
-<span class="cat">Flare SolarTech</span>
-<h4 class="title"><a href="{% url 'page-projects' %}">Maintenance And Support</a></h4>
-<a href="{% url 'page-projects' %}" class="theme-btn read-more"><i class="fa fa-plus"></i></a>
-</div>
-<div class="content-box-hover">
-<h4 class="title"><a href="{% url 'page-projects' %}">Maintenance And Support</a></h4>
-</div>
-<div class="overlay-1"></div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-
-<section class="features-section-two">
-<div class="float-image"><img src="{% static 'images/resource/float-img.png' %}" alt="Image"></div>
-<div class="icon-dots-2"></div>
-<div class="auto-container">
-<div class="row">
-
-<div class="content-column col-lg-8 order-lg-2">
-<div class="inner-column">
-<div class="sec-title light">
-<div class="sub-title-outer">
-<span class="sub-title">Why Choose Flare SolarTech</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">Why Flare SolarTech?
-</h2>
-<div class="text">Our goal is in Flare SolarTech contributes to society by providing the best rooftop <br> solar panel with 100% customer satisfaction which help in reducing global warming. <br> We provide the  best solar plant and infrastructure to the employees for producing <br> the best product.
-</div>
-</div>
-<div class="row">
-
-<div class="feature-block-two col-md-6 wow fadeInUp">
-<div class="inner-box">
-<div class="icon-border-3"></div>
-<div class="icon-box"><i class="icon flaticon-solar-energy"></i></div>
-<div class="content">
-<h6 class="title"><a href="{% url 'page-service-details' %}">Clean and Renewable</a></h6>
-</div>
-</div>
-</div>
-
-<div class="feature-block-two col-md-6 wow fadeInUp" data-wow-delay="200ms">
-<div class="inner-box">
-<div class="icon-border-3"></div>
-<div class="icon-box"><i class="icon flaticon-solar-panels"></i></div>
-<div class="content">
-<h6 class="title"><a href="{% url 'page-service-details' %}">Cost Efficiency</a></h6>
-</div>
-</div>
-</div>
-
-<div class="feature-block-two col-md-6 wow fadeInUp" data-wow-delay="300ms">
-<div class="inner-box">
-<div class="icon-border-3"></div>
-<div class="icon-box"><i class="icon flaticon-solar-panel-6"></i></div>
-<div class="content">
-<h6 class="title"><a href="{% url 'page-service-details' %}">Low environmental impact</a></h6>
-</div>
-</div>
-</div>
-
-<div class="feature-block-two col-md-6 wow fadeInUp" data-wow-delay="400ms">
-<div class="inner-box">
-<div class="icon-border-3"></div>
-<div class="icon-box"><i class="icon flaticon-solar-energy-1"></i></div>
-<div class="content">
-<h6 class="title"><a href="{% url 'page-service-details' %}">Energy Independence</a></h6>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-
-<section class="testimonial-section">
-<div class="icon-turbines-5"></div>
-<div class="auto-container">
-<div class="sec-title text-center">
-<div class="sub-title-outer">
-<span class="sub-title">testimonial</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">Success stories from clients</h2>
-</div>
-<div class="carousel-outer">
-<div class="testimonial-carousel owl-carousel owl-theme default-dots">
-
-<div class="testimonial-block">
-<div class="inner-box">
-<div class="icon-box"><span class="icon icon-quote"></span></div>
-<figure class="thumb"><img src="{% static 'images/resource/testi1-1.jpg' %}" alt="Image"></figure>
-<div class="text">Build and implement innovative, profitable and sustainable products and services</div>
-<h6 class="name">Mark Wood</h6>
-<span class="designation">CEO, Solar</span>
-<div class="icon-bulb"></div>
-</div>
-</div>
-
-<div class="testimonial-block">
-<div class="inner-box">
-<div class="icon-box"><span class="icon icon-quote"></span></div>
-<figure class="thumb"><img src="{% static 'images/resource/testi1-2.jpg' %}" alt="Image"></figure>
-<div class="text">Build and implement innovative, profitable and sustainable products and services</div>
-<h6 class="name">Mark Wood</h6>
-<span class="designation">CEO, Solar</span>
-<div class="icon-bulb"></div>
-</div>
-</div>
-
-<div class="testimonial-block">
-<div class="inner-box">
-<div class="icon-box"><span class="icon icon-quote"></span></div>
-<figure class="thumb"><img src="{% static 'images/resource/testi1-3.jpg' %}" alt="Image"></figure>
-<div class="text">Build and implement innovative, profitable and sustainable products and services</div>
-<h6 class="name">Mark Wood</h6>
-<span class="designation">CEO, Solar</span>
-<div class="icon-bulb"></div>
-</div>
-</div>
-
-<div class="testimonial-block">
-<div class="inner-box">
-<div class="icon-box"><span class="icon icon-quote"></span></div>
-<figure class="thumb"><img src="{% static 'images/resource/testi1-1.jpg' %}" alt="Image"></figure>
-<div class="text">Build and implement innovative, profitable and sustainable products and services</div>
-<h6 class="name">Mark Wood</h6>
-<span class="designation">CEO, Solar</span>
-<div class="icon-bulb"></div>
-</div>
-</div>
-
-<div class="testimonial-block">
-<div class="inner-box">
-<div class="icon-box"><span class="icon icon-quote"></span></div>
-<figure class="thumb"><img src="{% static 'images/resource/testi1-2.jpg' %}" alt="Image"></figure>
-<div class="text">Build and implement innovative, profitable and sustainable products and services</div>
-<h6 class="name">Mark Wood</h6>
-<span class="designation">CEO, Solar</span>
-<div class="icon-bulb"></div>
-</div>
-</div>
-
-<div class="testimonial-block">
-<div class="inner-box">
-<div class="icon-box"><span class="icon icon-quote"></span></div>
-<figure class="thumb"><img src="{% static 'images/resource/testi1-3.jpg' %}" alt="Image"></figure>
-<div class="text">Build and implement innovative, profitable and sustainable products and services</div>
-<h6 class="name">Mark Wood</h6>
-<span class="designation">CEO, Solar</span>
-<div class="icon-bulb"></div>
-</div>
-</div>
-
-<div class="testimonial-block">
-<div class="inner-box">
-<div class="icon-box"><span class="icon icon-quote"></span></div>
-<figure class="thumb"><img src="{% static 'images/resource/testi1-1.jpg' %}" alt="Image"></figure>
-<div class="text">Build and implement innovative, profitable and sustainable products and services</div>
-<h6 class="name">Mark Wood</h6>
-<span class="designation">CEO, Solar</span>
-<div class="icon-bulb"></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-
-<section class="call-to-action pull-down">
-<div class="bg bg-image" style="background-image: url(images/background/4.jpg);"></div>
-<div class="bg bg-shapes-3"></div>
-<div class="auto-container">
-<div class="row">
-
-<div class="image-column col-xl-8 col-lg-8 col-md-12 col-sm-12">
-<div class="inner-column">
-<figure class="image wow zoomIn"><img src="{% static 'images/resource/cta1-1.png' %}" alt="Image"></figure>
-<figure class="image-2 wow zoomIn bounce-x"><img src="{% static 'images/resource/cta1-2.png' %}" alt="Image"></figure>
-<div class="info-box wow fadeInUp">
-<h2 class="count">235,099 <span>KWH</span></h2>
-<div class="text">Of clean energy 2020-2023 Year</div>
-</div>
-</div>
-</div>
-
-<div class="content-column col-xl-4 col-lg-4 col-md-12 col-sm-12 wow fadeInRight" data-wow-delay="300ms">
-<div class="inner-column">
-<div class="contact-info-block">
-<figure class="image"><img src="{% static 'images/resource/cta1-3.jpg' %}" alt="Image"></figure>
-<div class="contact">
-<h2 class="text">Call us for any inquiry</h2>
-<a href="tel:88277 82165" class="number">88277 82165</a>
-<i class="icon flaticon-customer-service"></i>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-
-<!-- <section class="faq-section pt-0">
-<div class="anim-icons">
-<div class="icon-bulb-2 bounce-y"></div>
-<div class="icon-solar-6"></div>
-</div>
-<div class="auto-container">
-<div class="outer-box">
-<div class="row g-0">
-
-<div class="faq-column col-lg-6 col-md-12 col-sm-12 wow fadeInLeft">
-<div class="inner-column">
-<div class="icon-dots"></div>
-<div class="sec-title">
-<div class="sub-title-outer">
-<span class="sub-title">Faq's</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">Asked Questions</h2>
-</div>
-<ul class="accordion-box">
-
-<li class="accordion block active-tab">
-<div class="acc-btn active">
-What is solar system ?
-<i class="icon fal fa-plus"></i>
-</div>
-<div class="acc-content current">
-<div class="content">
-<div class="text">With over four decades of experience providing <br> solutions to large-scale enterprises throughout the globe.</div>
-</div>
-</div>
-</li>
-
-<li class="accordion block">
-<div class="acc-btn">
-    How Can I Monitor The Performance Of My Solar Panel System?
-
-<i class="icon fal fa-plus"></i>
-</div>
-<div class="acc-content">
-<div class="content">
-<div class="text">Most modern solar panel systems come with monitoring tools that allow you to track energy production and system performance. 
-</div>
-</div>
-</div>
-</li>
-
-<li class="accordion block">
-<div class="acc-btn">
-    What Maintenance Is Required For Solar Panels?
-<i class="icon fal fa-plus"></i>
-</div>
-<div class="acc-content">
-<div class="content">
-<div class="text">Solar panels generally require minimal maintenance. Regular cleaning to remove dust and debris, as well as occasional inspections for any damage or shading issues, is recommended.
-</div>
-</div>
-</div>
-</li>
-
-<li class="accordion block">
-<div class="acc-btn">
-    Can I Use Solar Panels During A Power Outage?
-    <i class="icon fal fa-plus"></i>
-</div>
-<div class="acc-content">
-<div class="content">
-<div class="text">Yes, if your solar panel system is equipped with battery storage or an uninterrupted power supply (UPS), you can use solar energy during a power outage.
-</div>
-</div>
-</div>
-</li>
-</ul>
-</div>
-</div>
-
-<div class="form-column col-lg-6 col-md-12 col-sm-12">
-<div class="bg bg-image" style="background-image: url(images/background/5.jpg)"></div>
-<div class="inner-column">
-
-<div class="contact-form style-two wow fadeIn" data-wow-delay="300ms">
-
-<form method="post" action="https://html.kodesolution.com/2023/soliur-html/get" id="contact-form">
-<h3 class="title text-center">Request A Quote</h3>
-<div class="row">
-<div class="col-lg-12 col-md-12 col-sm-12 form-group">
-<input type="text" name="full_name" placeholder="Your Name" required>
-</div>
-<div class="col-lg-12 col-md-6 col-sm-12 form-group">
-<input type="email" name="Email" placeholder="Your Email" required>
-</div>
-<div class="col-lg-6 col-md-6 col-sm-12 form-group">
-<input type="tel" name="Phone" placeholder="Phone" required>
-</div>
-<div class="col-lg-6 col-md-12 col-sm-12 form-group">
-<input type="text" name="subject" placeholder="Subject" required>
-</div>
-<div class="col-lg-12 col-md-12 col-sm-12 form-group">
-<label class="range-title">Number of Panels:</label>
-<div class="range-slider-one">
-<input type="text" class="range-amount" name="field-name" readonly>
-<div class="distance-range-slider"></div>
-</div>
-</div>
-<div class="col-lg-12 col-md-12 col-sm-12 form-group">
-<textarea name="message" placeholder="Your Message"></textarea>
-</div>
-<div class="col-lg-12 col-md-12 col-sm-12 form-group">
-<button class="theme-btn btn-style-one dark-bg hover-one" type="submit" name="submit-form"><span class="btn-title">Submit Request<i class="icon icon-sm-arrow"></i></span></button>
-</div>
-</div>
-</form>
-</div>
-
-</div>
-</div>
-</div>
-</div>
-</div>
-</section> -->
-
-
-<!-- <section class="news-section pt-0">
-<div class="icon-turbines-6"></div>
-<div class="auto-container">
-<div class="sec-title text-center">
-<div class="sub-title-outer">
-<span class="sub-title">Latest Blog</span>
-<span class="divider"></span>
-</div>
-<h2 class="letters-slide-up text-split">From the news room</h2>
-</div>
-<div class="row">
-
-<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image">
-<a href="#">
-<img src="{% static 'images/resource/news1-1.jpg' %}" alt="Image">
-<img src="{% static 'images/resource/news1-1.jpg' %}" alt="Image">
-</a>
-</figure>
-<span class="date"> <strong>25 <br><span>Jun</span></strong></span>
-</div>
-<div class="content-box">
-<ul class="post-meta">
-<li><i class="fal fa-user"></i>Admin</li>
-<li><i class="fa fa-comment"></i>0 Comments</li>
-</ul>
-<h4 class="title"><a href="#">Women + Nonbinary Crew <br> Compete at 2023 Solar.</a></h4>
-</div>
-<a href="#" class="theme-btn btn-style-one bg-orange"><span class="btn-title">Read Full<i class="icon icon-sm-arrow"></i></span></a>
-</div>
-</div>
-
-<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image">
-<a href="#">
-<img src="#" alt="Image">
-<img src="#" alt="Image">
-</a>
-</figure>
-<span class="date"> <strong>25 <br><span>Jun</span></strong></span>
-</div>
-<div class="content-box">
-<ul class="post-meta">
-<li><i class="fal fa-user"></i>Admin</li>
-<li><i class="fa fa-comment"></i>0 Comments</li>
-</ul>
-<h4 class="title"><a href="#">Women + Nonbinary Crew <br> Compete at 2023 Solar.</a></h4>
-</div>
-<a href="#" class="theme-btn btn-style-one bg-orange"><span class="btn-title">Read Full<i class="icon icon-sm-arrow"></i></span></a>
-</div>
-</div>
-
-<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
-<div class="inner-box">
-<div class="image-box">
-<figure class="image">
-<a href="#">
-<img src="#" alt="Image">
-<img src="#" alt="Image">
-</a>
-</figure>
-<span class="date"> <strong>25 <br><span>Jun</span></strong></span>
-</div>
-<div class="content-box">
-<ul class="post-meta">
-<li><i class="fal fa-user"></i>Admin</li>
-<li><i class="fa fa-comment"></i>0 Comments</li>
-</ul>
-<h4 class="title"><a href="#">Women + Nonbinary Crew <br> Compete at 2023 Solar.</a></h4>
-</div>
-<a href="#" class="theme-btn btn-style-one bg-orange"><span class="btn-title">Read Full<i class="icon icon-sm-arrow"></i></span></a>
-</div>
-</div>
-</div>
-</div>
-</section> -->
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-
-<section class="clients-section">
-
-<div class="sponsors-outer">
-
-<ul class="clients-carousel owl-carousel owl-theme disable-navs">
-<li class="client-block">
-<a href="#" class="image">
-<img src="{% static 'images/clients/1.png' %}" alt="Image">
-<img src="{% static 'images/clients/1-1.png' %}" alt="Image">
-</a>
-</li>
-<li class="client-block">
-<a href="#" class="image">
-<img src="{% static 'images/clients/2.png' %}" alt="Image">
-<img src="{% static 'images/clients/2-1.png' %}" alt="Image">
-</a>
-</li>
-<li class="client-block">
-<a href="#" class="image">
-<img src="{% static 'images/clients/3.png' %}" alt="Image">
-<img src="{% static 'images/clients/3-1.png' %}" alt="Image">
-</a>
-</li>
-<li class="client-block">
-<a href="#" class="image">
-<img src="{% static 'images/clients/4.png' %}" alt="Image">
-<img src="{% static 'images/clients/4-1.png' %}" alt="Image">
-</a>
-</li>
-<li class="client-block">
-<a href="#" class="image">
-<img src="{% static 'images/clients/5.png' %}" alt="Image">
-<img src="{% static 'images/clients/5-1.png' %}" alt="Image">
-</a>
-</li>
-<li class="client-block">
-<a href="#" class="image">
-<img src="{% static 'images/clients/6.png' %}" alt="Image">
-<img src="{% static 'images/clients/6-1.png' %}" alt="Image">
-</a>
-</li>
-</ul>
-</div>
-</section>
-
+  <a href="{% url 'home' %}?q=" class="fo-nav-item">
+    <span class="fo-nav-icon">🔍</span><span class="fo-nav-label">Search</span>
+  </a>
+  {% if user.is_authenticated %}
+    <a href="{% url 'chat_room' request.user.username %}" class="fo-nav-item">
+      <span class="fo-nav-icon">💬</span><span class="fo-nav-label">Messages</span>
+    </a>
+  {% else %}
+    <a href="{% url 'login' %}" class="fo-nav-item">
+      <span class="fo-nav-icon">💬</span><span class="fo-nav-label">Messages</span>
+    </a>
+  {% endif %}
+  <a href="#" class="fo-nav-item">
+    <span class="fo-nav-icon">🔔</span><span class="fo-nav-label">Alerts</span>
+  </a>
+  {% if user.is_authenticated %}
+    <a href="{% url 'profile' user.username %}" class="fo-nav-item">
+      <span class="fo-nav-icon">👤</span><span class="fo-nav-label">Profile</span>
+    </a>
+  {% else %}
+    <a href="{% url 'login' %}" class="fo-nav-item">
+      <span class="fo-nav-icon">🔑</span><span class="fo-nav-label">Login</span>
+    </a>
+  {% endif %}
+</nav>
+
+<style>
+  .fo-avatar {
+    width: 38px; height: 38px; border-radius: 50%;
+    background: linear-gradient(135deg, #7c6ef7, #5a4fcf);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 15px; color: #fff; flex-shrink: 0;
+  }
+  .fo-action-btn {
+    background: transparent; border: none; color: #9a9abf;
+    font-size: 13px; padding: 6px 10px; border-radius: 8px;
+    cursor: pointer; display: flex; align-items: center; gap: 4px;
+    transition: background 0.15s, color 0.15s;
+  }
+  .fo-action-btn:hover { background: rgba(124, 110, 247, 0.12); color: #c4b5fd; }
+  .feed-comments { border-top: 1px solid rgba(124, 110, 247, 0.12); padding-top: 10px; }
+  .fo-empty-state { padding: 3rem 1.5rem; }
+  .fo-fab {
+    position: fixed; bottom: 80px; right: 20px; width: 52px; height: 52px;
+    background: #7c6ef7; border-radius: 50%; display: flex;
+    align-items: center; justify-content: center; font-size: 20px;
+    text-decoration: none; box-shadow: 0 4px 20px rgba(124, 110, 247, 0.45); z-index: 999;
+  }
+  .fo-bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; height: 62px;
+    background: #0f1117; border-top: 1px solid rgba(124, 110, 247, 0.18);
+    display: flex; align-items: center; justify-content: space-around; z-index: 1000; padding: 0 8px;
+  }
+  .fo-nav-item {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    text-decoration: none; padding: 6px 16px; border-radius: 12px; flex: 1;
+  }
+  .fo-nav-item:hover { background: rgba(124, 110, 247, 0.1); }
+  .fo-nav-icon { font-size: 20px; line-height: 1; }
+  .fo-nav-label { font-size: 11px; color: #6b6b8e; font-weight: 500; }
+  .fo-nav-active .fo-nav-icon { filter: drop-shadow(0 0 4px #7c6ef7); }
+  .fo-nav-active .fo-nav-label { color: #7c6ef7; }
+  .dropdown-menu-item:hover { background: rgba(255, 255, 255, 0.08) !important; }
+</style>
+
+<script>
+  // Comment box show/hide
+  function showCommentBox(postId) {
+    var box = document.getElementById("comment-box-" + postId);
+    box.style.display = (box.style.display === "none" || box.style.display === "") ? "block" : "none";
+  }
+
+  // Like button (AJAX, no page reload)
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(".like-btn");
+    if (!btn) return;
+
+    var postId = btn.getAttribute("data-post-id");
+    var csrfInput = document.querySelector("[name=csrfmiddlewaretoken]");
+    var csrf = csrfInput ? csrfInput.value : "";
+
+    fetch("/like/" + postId + "/", {
+      method: "POST",
+      headers: { "X-CSRFToken": csrf, "X-Requested-With": "fetch" }
+    })
+      .then(res => res.json())
+      .then(data => {
+        var icon = data.liked ? "❤️" : "🤍";
+        btn.innerHTML = icon + ' <span id="like-count-' + postId + '">' + data.count + '</span> Like';
+      });
+  });
+</script>
 {% endblock %}
