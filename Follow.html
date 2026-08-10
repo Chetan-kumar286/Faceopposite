@@ -1,0 +1,23 @@
+{% extends 'newapp/base.html'%}
+
+{% block start %}
+
+<div class="container">
+
+    <h2>Following</h2>
+
+    <div class="list-group mt-4">
+
+        {% for following in following_user %}
+        <h5>
+            @{% profile.user.username %}
+        </h5>
+        
+        <a href="{% url 'toggle_follow' profile.user.id %}"> followers_count</a>
+
+
+    </div>
+
+</div>
+
+{% endblock %}
