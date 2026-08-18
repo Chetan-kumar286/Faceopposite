@@ -1,0 +1,218 @@
+{% extends 'newapp/base.html' %}
+{% load static %}
+
+{% block title %}Settings | FaceOpposite{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="section-head mb-4">
+        <div>
+            <h1 class="page-title">⚙️ Settings & Privacy</h1>
+            <p class="subtle">
+                Manage your account, privacy, security and notification preferences.
+            </p>
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <!-- Account -->
+        <div class="card">
+            <div class="card-head">
+                <div>
+                    <div class="card-user text-white">👤 Account Center</div>
+                    <div class="card-meta">Manage your account information</div>
+                </div>
+            </div>
+
+            <div class="card-actions">
+                <a href="#" class="action">Edit Profile</a>
+                <a href="#" class="action">Change Username</a>
+                <a href="#" class="action">Change Email</a>
+                <a href="#" class="action">Change Password</a>
+                <a href="{% url 'terms' %}" class="action">Terms & Conditions</a>
+            </div>
+        </div>
+
+        <!-- Privacy -->
+        <div class="card">
+            <div class="card-head">
+                <div>
+                    <div class="card-user text-white">🔒 Privacy</div>
+                    <div class="card-meta">Control your privacy</div>
+                </div>
+            </div>
+
+            <div class="card-text">
+
+                <div class="form-check form-switch mb-2">
+                    <input class="form-check-input" type="checkbox">
+                    <label class="form-check-label">
+                        Private Account
+                    </label>
+                </div>
+
+                <div class="form-check form-switch mb-2">
+                    <input class="form-check-input" type="checkbox" checked>
+                    <label class="form-check-label">
+                        Allow Messages
+                    </label>
+                </div>
+
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox">
+                    <label class="form-check-label">
+                        Show Online Status
+                    </label>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Notifications -->
+        <div class="card">
+            <div class="card-head">
+                <div>
+                    <div class="card-user text-white">🔔 Notifications</div>
+                    <div class="card-meta">Notification preferences</div>
+                </div>
+            </div>
+
+            <div class="card-text">
+
+                <div class="form-check form-switch mb-2">
+                    <input class="form-check-input" type="checkbox" checked>
+                    <label class="form-check-label">
+                        Post Notifications
+                    </label>
+                </div>
+
+                <div class="form-check form-switch mb-2">
+                    <input class="form-check-input" type="checkbox" checked>
+                    <label class="form-check-label">
+                        Message Notifications
+                    </label>
+                </div>
+
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox">
+                    <label class="form-check-label">
+                        Email Notifications
+                    </label>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Security -->
+        <div class="card">
+            <div class="card-head">
+                <div>
+                    <div class="card-user text-white">🛡 Security</div>
+                    <div class="card-meta">Protect your account</div>
+                </div>
+            </div>
+
+            <div class="card-actions">
+                <a href="#" class="action">Change Password</a>
+                <a href="#" class="action">Login Activity</a>
+                <a href="#" class="action">Two Factor Authentication</a>
+            </div>
+        </div>
+
+        <!-- Feed -->
+        <div class="card">
+            <div class="card-head">
+                <div>
+                    <div class="card-user text-white">📰 Feed Preferences</div>
+                    <div class="card-meta">Customize your feed</div>
+                </div>
+            </div>
+
+            <div class="card-text">
+
+                <div class="form-check form-switch mb-2">
+                    <input class="form-check-input" type="checkbox" checked>
+                    <label class="form-check-label">
+                        Auto Play Videos
+                    </label>
+                </div>
+
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" checked>
+                    <label class="form-check-label">
+                        Show Latest Posts First
+                    </label>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="card">
+            <div class="card-head">
+                <div>
+                    <div class="card-user text-white">📊 Account Statistics</div>
+                    <div class="card-meta">Your profile overview</div>
+                </div>
+            </div>
+
+            <div class="kpis">
+
+                <div class="kpi">
+                    <div class="v">{{ posts_count }}</div>
+                    <div class="k">Posts</div>
+                </div>
+
+                <div class="kpi">
+                    <div class="v">{{ followers_count }}</div>
+                    <div class="k">Followers</div>
+                </div>
+
+                <div class="kpi">
+                    <div class="v">{{ following_count }}</div>
+                    <div class="k">Following</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Danger Zone -->
+        <div class="card">
+
+            <div class="card-head">
+                <div>
+                    <div class="card-user text-danger">
+                        ⚠ Danger Zone
+                    </div>
+                    <div class="card-meta">
+                        Permanent actions
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-actions">
+
+                <a href="{% url 'logout' %}" class="btn btn-warning">
+                    Logout
+                </a>
+
+                <!-- <a href="{% url 'delete_account' request.user.username %}" class="btn btn-danger">
+                    Delete Account
+                </a> -->
+
+                 <a href="#" class="btn btn-danger">
+                    Delete Account
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
