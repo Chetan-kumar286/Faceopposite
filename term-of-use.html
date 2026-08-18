@@ -1,0 +1,304 @@
+{% extends 'newapp/base.html' %}
+{% load static %}
+
+{% block title %}Terms & Conditions | FaceOpposite{% endblock %}
+
+{% block content %}
+
+<div class="container pb-5 mb-5">
+
+    <!-- Page Header -->
+    <div class="panel mb-4 p-4 rounded-4">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h1 class="display-6 fw-bold">
+                    Terms & Conditions.
+                    <span class="grad">Know your rights.</span>
+                </h1>
+                <p class="subtle mb-0">
+                    Yeh terms aapke aur FaceOpposite ke beech ka agreement hai.
+                    Platform use karne se pehle inhe padh lo.
+                    <span class="badge bg-secondary ms-1">Updated: 13-June-2026</span>
+                </p>
+            </div>
+            <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                <a href="{% url 'home' %}" class="btn btn-outline-light btn-sm me-2">← Back</a>
+                <a href="{% url 'community' %}" class="btn btn-primary btn-sm">Go to Feed</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- KPI Stats (Bootstrap grid + card) -->
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-md-3">
+            <div class="card bg-dark border-secondary-subtle text-center h-100 fo-kpi-card">
+                <div class="card-body">
+                    <div class="fs-3 mb-1">📝</div>
+                    <div class="fw-bold text-light">5 Sections</div>
+                    <div class="small text-light">Terms clearly divided</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card bg-dark border-secondary-subtle text-center h-100 fo-kpi-card">
+                <div class="card-body">
+                    <div class="fs-3 mb-1">🔒</div>
+                    <div class="fw-bold text-light">Your Data</div>
+                    <div class="small text-white">Aapka data aapka hai</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card bg-dark border-secondary-subtle text-center h-100 fo-kpi-card">
+                <div class="card-body">
+                    <div class="fs-3 mb-1">🛡️</div>
+                    <div class="fw-bold text-light">Safe</div>
+                    <div class="small text-white">Platform security first</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card bg-dark border-secondary-subtle text-center h-100 fo-kpi-card">
+                <div class="card-body">
+                    <div class="fs-3 mb-1">📧</div>
+                    <div class="fw-bold text-light">Support</div>
+                    <div class="small text-white">24/7 help available</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms Sections as Bootstrap Accordion -->
+    <div class="accordion mb-4 fo-accordion" id="termsAccordion">
+
+        <!-- Section 1 -->
+        <div class="accordion-item bg-dark border-secondary-subtle">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-dark text-light" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#section1">
+                    <span class="fo-terms-number me-3">1</span> Sharing Your Content and Information
+                </button>
+            </h2>
+            <div id="section1" class="accordion-collapse collapse" data-bs-parent="#termsAccordion">
+                <div class="accordion-body text-light small">
+                    <p>Aap jo bhi content, photos, text, ya videos post karte ho FaceOpposite par — woh sab aapka apna hai. Aap control kar sakte ho ki aapki information kaise share hoti hai privacy settings ke through.</p>
+                    <p>Jab aap intellectual property wala content (jaise photos, videos) post karte ho, toh aap FaceOpposite ko ek non-exclusive, transferable, royalty-free, worldwide license dete ho — taki aapke friends woh content dekh saken.</p>
+                    <p class="mb-0">Jab aap apna content delete karte ho, toh woh recycle bin jaise delete hota hai. Lekin backup copies mein kuch time ke liye reh sakta hai permanently delete hone se pehle.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="accordion-item bg-dark border-secondary-subtle">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-dark text-light" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#section2">
+                    <span class="fo-terms-number me-3">2</span> Safety Guidelines
+                </button>
+            </h2>
+            <div id="section2" class="accordion-collapse collapse" data-bs-parent="#termsAccordion">
+                <div class="accordion-body text-light small">
+                    <p>Hum apni poori koshish karte hain FaceOpposite ko safe rakhne ki, lekin 100% guarantee nahi de sakte. Aapki help chahiye platform ko secure rakhne ke liye:</p>
+                    <ul class="list-group list-group-flush fo-list">
+                        <li class="list-group-item bg-transparent text-light">❌ Spam ya unauthorized commercial communications na bhejo</li>
+                        <li class="list-group-item bg-transparent text-light">❌ Automated tools (bots, scrapers) se data collect na karo</li>
+                        <li class="list-group-item bg-transparent text-light">❌ Viruses ya malicious code upload na karo</li>
+                        <li class="list-group-item bg-transparent text-light">❌ Kisi ko bully, intimidate ya harass na karo</li>
+                        <li class="list-group-item bg-transparent text-light">❌ Hate speech, threats, porn ya violence wala content na daalo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="accordion-item bg-dark border-secondary-subtle">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-dark text-light" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#section3">
+                    <span class="fo-terms-number me-3">3</span> Registration and Account Security
+                </button>
+            </h2>
+            <div id="section3" class="accordion-collapse collapse" data-bs-parent="#termsAccordion">
+                <div class="accordion-body text-light small">
+                    <p>Aap FaceOpposite par register kar sakte ho aur apna account use kar sakte ho. Security ke liye please apna password aur email kisi ko na do.</p>
+                    <ul class="list-group list-group-flush fo-list">
+                        <li class="list-group-item bg-transparent text-white">✅ Apna real name aur sahi information do  || Give your real info and name</li>
+                        <li class="list-group-item bg-transparent text-white">✅ Sirf apne liye account banao, kisi aur ke liye nahi || create account for you not for others</li>
+                        <li class="list-group-item bg-transparent text-white">✅ Sirf ek personal profile banao || create only on personal Account</li>
+                        <li class="list-group-item bg-transparent text-white">✅ Agar account block ho, toh dobara mat banao || if your account got blocked dont create other but you can report the issue</li>
+                        <li class="list-group-item bg-transparent text-white">✅ 13 saal se chhote ho toh platform use na karo || if u are not 13 please dont use this website</li>
+                        <li class="list-group-item bg-transparent text-white">✅ Contact information accurate rakho || put your info accurately</li>
+                        <li class="list-group-item bg-transparent text-white">✅ Password kabhi share mat karo || dont share your Password</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="accordion-item bg-dark border-secondary-subtle">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-dark text-light" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#section4">
+                    <span class="fo-terms-number me-3">4</span> Termination of Agreement
+                </button>
+            </h2>
+            <div id="section4" class="accordion-collapse collapse" data-bs-parent="#termsAccordion">
+                <div class="accordion-body text-light small mb-0">
+                    <p class="mb-0">Agar aap in terms ko violate karte ho, ya hume legal risk hota hai, toh hum aapko platform ki services dena band kar sakte hain. Aapko email ya next login par notify kiya jayega.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="accordion-item bg-dark border-secondary-subtle">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-dark text-light" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#section5">
+                    <span class="fo-terms-number me-3">5</span> Disputes and Contact
+                </button>
+            </h2>
+            <div id="section5" class="accordion-collapse collapse" data-bs-parent="#termsAccordion">
+                <div class="accordion-body text-light small">
+                    <p>Koi bhi dispute aapke local regional courts mein resolve hogi. Agar koi sawaal hai toh humein email karo:</p>
+                    <div class="d-flex align-items-center gap-2 fo-contact-box p-2 rounded-3">
+                        <span class="fs-5">📧</span>
+                        <span class="text-light">support@faceopposite.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Comparison Table (Bootstrap table) -->
+    <div class="card bg-dark border-secondary-subtle mb-4">
+        <div class="card-body">
+            <h5 class="text-light mb-3">⚖️ FaceOpposite vs Facebook — Terms Comparison</h5>
+            <div class="table-responsive">
+                <table class="table table-dark table-borderless align-middle mb-0 fo-compare-table">
+                    <thead>
+                        <tr class="border-bottom border-secondary-subtle">
+                            <th class="small text-light">Feature</th>
+                            <th class="small text-success">FaceOpposite</th>
+                            <th class="small text-danger">Facebook</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="small text-light">Content ownership</td>
+                            <td class="small text-success">✅ Aapka content aapka</td>
+                            <td class="small text-danger">❌ Facebook bhi license leta hai</td>
+                        </tr>
+                        <tr>
+                            <td class="small text-light">Data usage</td>
+                            <td class="small text-success">✅ Sirf platform ke liye</td>
+                            <td class="small text-danger">❌ Ads ke liye use hota hai</td>
+                        </tr>
+                        <tr>
+                            <td class="small text-light">Account deletion</td>
+                            <td class="small text-success">✅ Aap delete kar sakte ho</td>
+                            <td class="small text-danger">❌ Complex process</td>
+                        </tr>
+                        <tr>
+                            <td class="small text-light">Age limit</td>
+                            <td class="small text-success">✅ 13+ years</td>
+                            <td class="small text-danger">❌ 13+ years (same)</td>
+                        </tr>
+                        <tr>
+                            <td class="small text-light">Dispute resolution</td>
+                            <td class="small text-success">✅ Local courts</td>
+                            <td class="small text-danger">❌ Corporate arbitration</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Note -->
+    <div class="panel text-center p-3 rounded-4">
+        <p class="subtle mb-1">
+            FaceOpposite — Privacy-first social platform. No algorithm manipulation. No tracking-based feed ranking.
+        </p>
+        <p class="subtle mb-0" style="font-size:13px;">
+            Questions? <a href="{% url 'community' %}" class="grad" style="text-decoration:none;">Community pe poocho</a>
+        </p>
+    </div>
+
+</div>
+
+<!-- Bottom Nav -->
+<nav class="fo-bottom-nav">
+    <a href="{% url 'home' %}" class="fo-nav-item">
+        <span class="fo-nav-icon">🏠</span>
+        <span class="fo-nav-label">Home</span>
+    </a>
+    <a href="{% url 'home' %}?search_user=" class="fo-nav-item">
+        <span class="fo-nav-icon">🔍</span>
+        <span class="fo-nav-label">Search</span>
+    </a>
+    <a href="#" class="fo-nav-item">
+        <span class="fo-nav-icon">🔔</span>
+        <span class="fo-nav-label">Alerts</span>
+    </a>
+    {% if user.is_authenticated %}
+    <a href="{% url 'profile' user.username %}" class="fo-nav-item">
+        <span class="fo-nav-icon">👤</span>
+        <span class="fo-nav-label">Profile</span>
+    </a>
+    {% else %}
+    <a href="{% url 'login' %}" class="fo-nav-item">
+        <span class="fo-nav-icon">🔑</span>
+        <span class="fo-nav-label">Login</span>
+    </a>
+    {% endif %}
+</nav>
+
+<style>
+/* Theme overrides on top of Bootstrap dark */
+.fo-kpi-card { transition: transform 0.15s; }
+.fo-kpi-card:hover { transform: translateY(-2px); }
+
+.fo-terms-number {
+    font-size: 20px;
+    font-weight: 800;
+    color: #7c6ef7;
+    display: inline-block;
+    min-width: 24px;
+}
+
+.fo-accordion .accordion-button:not(.collapsed) {
+    background: rgba(124,110,247,0.1) !important;
+    color: #e0e0f0 !important;
+    box-shadow: none;
+}
+.fo-accordion .accordion-button:focus { box-shadow: none; }
+.fo-accordion .accordion-button::after { filter: invert(1); }
+
+.fo-list .list-group-item { border-color: rgba(255,255,255,0.06) !important; font-size: 13px; }
+
+.fo-contact-box {
+    background: rgba(124,110,247,0.08);
+    border: 1px solid rgba(124,110,247,0.2);
+}
+
+.fo-compare-table th, .fo-compare-table td { border-color: rgba(255,255,255,0.05) !important; }
+
+/* Bottom Nav */
+.fo-bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; height: 62px;
+    background: #0f1117; border-top: 1px solid rgba(124,110,247,0.18);
+    display: flex; align-items: center; justify-content: space-around;
+    z-index: 1000; padding: 0 8px;
+}
+.fo-nav-item {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    text-decoration: none; padding: 6px 16px; border-radius: 12px;
+    transition: background 0.15s; flex: 1;
+}
+.fo-nav-item:hover { background: rgba(124,110,247,0.1); }
+.fo-nav-icon { font-size: 20px; line-height: 1; }
+.fo-nav-label { font-size: 11px; color: #6b6b8e; font-weight: 500; }
+</style>
+
+{% endblock %}
