@@ -1,0 +1,90 @@
+{% extends 'newapp/base.html' %} {% load static %} {% block title %}Create
+Account | FaceOpposite{% endblock %} {% block content %}
+
+<div class="container">
+  <div class="panel mx-auto" style="max-width: 700px">
+    <div class="text-center mb-4">
+      <h1 class="fw-bold">Join FaceOpposite</h1>
+      <p class="subtle">
+        Create your account and start sharing photos, videos and posts.
+      </p>
+    </div>
+
+    {% if messages %} {% for message in messages %}
+    <div class="alert alert-warning">{{ message }}</div>
+    {% endfor %} {% endif %}
+
+    <form method="POST">
+      {% csrf_token %}
+
+      <div class="mb-3">
+        <label class="form-label"> Username </label>
+
+        <input
+          type="text"
+          name="username"
+          class="form-control bg-transparent text-white p-3"
+          placeholder="Choose a username"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label"> Email </label>
+
+        <input
+          type="email"
+          name="email"
+          class="form-control bg-transparent text-white p-3"
+          placeholder="Choose a username"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label"> Password </label>
+
+        <input
+          type="password"
+          name="password"
+          class="form-control bg-transparent text-white p-3"
+          placeholder="Create password"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label"> Confirm Password </label>
+
+        <input
+          type="password"
+          name="confirm_password"
+          class="form-control bg-transparent text-white p-3"
+          placeholder="Confirm password"
+          required
+        />
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label"> About You </label>
+
+        <textarea
+          name="bio"
+          rows="3"
+          class="form-control bg-transparent text-white"
+          placeholder="Tell people something about yourself"
+        ></textarea>
+      </div>
+
+      <div class="d-grid gap-2">
+        <button type="submit" class="btn btn-primary">Create Account</button>
+
+        <a href="{% url 'login' %}" class="btn btn-outline-light">
+          I already have an account
+        </a>
+      </div>
+    </form>
+  </div>
+</div>
+
+{% endblock %}
