@@ -1,0 +1,98 @@
+{% extends 'newapp/base.html' %}
+
+{% block title %}Login — FaceOpposite{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-5 col-md-7">
+
+        <div class="panel">
+
+            <div class="text-center mb-4">
+
+                <div class="logo-mark mx-auto mb-3">
+                    ◎
+                </div>
+
+                <h2 class="fw-bold">
+                    Welcome Back
+                </h2>
+
+                <p class="subtle">
+                    Login to continue your FaceOpposite experience.
+                </p>
+
+            </div>
+
+            <form method="POST">
+
+                {% csrf_token %}
+
+                <div class="mb-3">
+
+                    <label class="form-label text-white">
+                        Username
+                    </label>
+
+                    <input
+                        type="text"
+                        name="username"
+                        class="form-control bg-transparent text-white"
+                        placeholder="Enter username"
+                        required
+                    >
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label class="form-label text-white">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        name="password"
+                        class="form-control bg-transparent text-white"
+                        placeholder="Enter password"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 mb-3">
+                    Login
+                </button>
+
+                <a href="{% url 'signup' %}" class="btn btn-ghost w-100">
+                    Create New Account
+                </a>
+
+            </form>
+
+            <hr style="border-color: var(--stroke);">
+
+            <div class="text-center">
+
+                <p class="subtle mb-0">
+                    Don't have an account?
+                    <a href="{% url 'signup' %}" class="text-info text-decoration-none">
+                        Sign Up
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+{% endblock %}
