@@ -1,0 +1,173 @@
+{% extends 'newapp/base.html' %}
+
+{% block title %}Chat{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+<div class="panel">
+
+    <div class="card-head mb-3">
+
+        <div>
+            <div class="card-user">
+                💬 @{{ other_user.username }}
+            </div>
+
+            <div class="card-meta">
+                Direct Message
+            </div>
+        </div>
+
+        <a href="{% url 'community' %}" class="btn btn-ghost">
+            ← Back
+        </a>
+
+    </div>
+
+    <div
+        class="card"
+        id="chatBox"
+        style="height:500px; overflow-y:auto;"
+    >
+
+        {% for message in chat_messages %}
+
+            {% if message.sender == request.user %}
+
+                <div style="display:flex; justify-content:flex-end; margin-bottom:12px;">
+
+                    <div style="
+                        max-width:70%;
+                        padding:12px;
+                        border-radius:18px;
+                        background:linear-gradient(
+                            135deg,
+                            var(--primary),
+                            var(--primary2)
+                        );
+                        color:white;
+                    ">
+
+                        {{ message.text }}
+
+                        <div style="
+                            font-size:11px;
+                            opacity:.8;
+                            margin-top:4px;
+                        ">
+                            {{ message.timestamp|date:'H:i' }}
+                        </div>
+
+                    </div>
+
+                </div>
+
+            {% else %}
+
+                <div style="display:flex; justify-content:flex-start; margin-bottom:12px;">
+
+                    <div style="
+                        max-width:70%;
+                        padding:12px;
+                        border-radius:18px;
+                        background:rgba(255,255,255,.08);
+                        border:1px solid var(--stroke);
+                    ">
+
+                        {{ message.text }}
+
+                        <div style="
+                            font-size:11px;
+                            color:var(--muted2);
+                            margin-top:4px;
+                        ">
+                            {{ message.timestamp|date:'H:i' }}
+                        </div>
+
+                    </div>
+
+                </div>
+
+            {% endif %}
+
+        {% empty %}
+
+            <div class="text-center py-5">
+
+                <p class="subtle">
+                    No messages yet. Start the conversation.
+                </p>
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+    <form method="POST" class="row mt-3">
+
+        {% csrf_token %}
+
+        <div class="col-md-10">
+
+            <input type="text" name="message_text" class="form-control bg-transparent text-white container-fluid" placeholder="Type a message..." autocomplete="off" required
+            >
+        </div>
+
+        <div class="col-md-2">
+
+            <button
+                type="submit"
+                class="btn btn-primary w-100"
+            >
+                Send
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+
+</div>
+
+<script>
+const chatBox = document.getElementById('chatBox');
+
+if (chatBox) {
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+</script>
+
+{% endblock %} 
+
+<div id="chat-messages" style="height:300px; overflow-y:auto; border:1px solid gray; padding:10px;">
+    {% for msg in chat_messages %}
+        <p><strong>{{ msg.sender.username }}:</strong> {{ msg.text }}</p>
+    {% endfor %}
+</div>
+
+<input id="chat-input" type="text" placeholder="Message likho...">
+<button id="chat-send">Send</button>
+
+<script>
+const roomName = "{{ room_name }}";
+const receiverUsername = "{{ other_user.username }}";
+
+const chatSocket = new WebSocket("ws://" + window.location.host + "/ws/chat/" + roomName + "/");
+
+chatSocket.onmessage = function(e) {
+    const data = JSON.parse(e.data);
+    document.getElementById("chat-messages").innerHTML += "<p><strong>" + data.sender + ":</strong> " + data.message + "</p>";
+};
+
+document.getElementById("chat-send").onclick = function() {
+    const input = document.getElementById("chat-input");
+    if (input.value.trim() === "") return;
+    chatSocket.send(JSON.stringify({ "message": input.value, "receiver": receiverUsername }));
+    input.value = "";
+};
+</script>
