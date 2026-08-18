@@ -1,0 +1,11 @@
+{% comment %}
+Renders a single comment item for AJAX/fetch in home.html.
+Expected: comment.user.username and comment.text
+{% endcomment %}
+<div class="fo-comment-item" id="comment-{{ comment.id }}">
+  <a href="{% url 'profile' comment.user.username %}" class="fo-comment-user">
+    @{{ comment.user.username }}
+  </a>
+  <span class="fo-comment-text">{{ comment.text }}</span>
+</div>
+
